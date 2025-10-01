@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Case for Developing IgboTTS: Advancing Speech Technology for the Igbo Language | Research Paper</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Research paper by Nzubechukwu Dominic Nwoke on developing IgboTTS, a text-to-speech system for the Igbo language. Explores speech technology, accessibility, cultural preservation, and tonal language challenges for African languages.">
+    <meta name="keywords" content="IgboTTS, Igbo language, text-to-speech, speech technology, African languages, TTS, low-resource languages, accessibility, tonal languages, Nzubechukwu Dominic Nwoke, COOU, research paper, speech synthesis, language preservation">
+    <meta name="author" content="Nzubechukwu Dominic Nwoke">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="The Case for Developing IgboTTS: Research Paper">
+    <meta property="og:description" content="Research paper on developing IgboTTS for advancing speech technology in the Igbo language by Nzubechukwu Dominic Nwoke.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://nzubechukwu-nwoke.github.io/research/igbotts-paper.html">
+    <meta property="og:site_name" content="Nzubechukwu Dominic Nwoke Research">
+    <meta property="article:author" content="Nzubechukwu Dominic Nwoke">
+    <meta property="article:published_time" content="2024-10-01">
+    <meta property="article:section" content="Speech Technology">
+    <meta property="article:tag" content="IgboTTS, Speech Technology, African Languages, TTS Research">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="The Case for Developing IgboTTS: Research Paper">
+    <meta name="twitter:description" content="Research paper on developing IgboTTS for advancing speech technology in the Igbo language.">
+    <meta name="twitter:creator" content="@nzubechukwu_nwoke">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://nzubechukwu-nwoke.github.io/research/igbotts-paper.html">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "headline": "The Case for Developing IgboTTS: Advancing Speech Technology for the Igbo Language",
+        "author": {
+            "@type": "Person",
+            "name": "Nzubechukwu Dominic Nwoke",
+            "affiliation": {
+                "@type": "EducationalOrganization",
+                "name": "Chukwuemeka Odumegwu Ojukwu University"
+            }
+        },
+        "datePublished": "2024-10-01",
+        "description": "This paper argues for the development of IgboTTS, a high-quality text-to-speech system tailored for the Igbo language, addressing linguistic, educational, cultural, and technological motivations.",
+        "keywords": "IgboTTS, Igbo language, text-to-speech, speech technology, African languages, accessibility, tonal languages",
+        "inLanguage": "en",
+        "about": [
+            {
+                "@type": "Thing",
+                "name": "Speech Technology"
+            },
+            {
+                "@type": "Thing", 
+                "name": "Igbo Language"
+            },
+            {
+                "@type": "Thing",
+                "name": "Text-to-Speech"
+            },
+            {
+                "@type": "Thing",
+                "name": "Accessibility Technology"
+            }
+        ],
+        "publisher": {
+            "@type": "Person",
+            "name": "Nzubechukwu Dominic Nwoke"
+        }
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        'primary': '#60a5fa',
+                        'secondary': '#a78bfa',
+                        'accent': '#34d399',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-slate-50 text-slate-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="../index.html" class="flex items-center text-slate-600 hover:text-primary transition-colors duration-300">
+                    <i class="fas fa-arrow-left mr-2"></i>
+                    Back to Portfolio
+                </a>
+                <div class="flex items-center space-x-4">
+                    <button onclick="window.print()" class="flex items-center px-4 py-2 bg-primary/10 text-primary rounded-lg hover:bg-primary hover:text-white transition-all duration-300">
+                        <i class="fas fa-print mr-2"></i>
+                        Print
+                    </button>
+                    <button onclick="downloadPDF()" class="flex items-center px-4 py-2 bg-secondary/10 text-secondary rounded-lg hover:bg-secondary hover:text-white transition-all duration-300">
+                        <i class="fas fa-download mr-2"></i>
+                        Download PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Paper Content -->
+    <div class="max-w-4xl mx-auto px-4 py-12">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-slate-800 mb-4">
+                The Case for Developing IgboTTS: Advancing Speech Technology for the Igbo Language
+            </h1>
+            <div class="text-lg text-slate-600 mb-6">
+                <p class="mb-2"><strong>Author:</strong> Nzubechukwu Dominic Nwoke</p>
+                <p class="mb-2"><strong>Institution:</strong> Chukwuemeka Odumegwu Ojukwu University</p>
+                <p><strong>Date:</strong> October 2024</p>
+            </div>
+        </div>
+
+        <!-- Paper Body -->
+        <div id="paper-content" class="bg-white rounded-lg shadow-lg p-8 md:p-12 space-y-8">
+            <!-- Abstract -->
+            <section>
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-primary pb-2">Abstract</h2>
+                <p class="text-slate-700 leading-relaxed">
+                    Text-to-speech (TTS) technology has become a cornerstone of modern human-computer interaction, supporting accessibility, education, and communication across diverse languages. However, most advances in TTS remain focused on high-resource languages, while African languages such as Igbo remain largely excluded. The Igbo language, spoken by over 25 million people worldwide, requires urgent technological integration to safeguard its cultural vitality and support digital inclusion. This paper argues for the development of IgboTTS, a high-quality text-to-speech system tailored for the Igbo language. We outline the linguistic, educational, cultural, and technological motivations, review existing research efforts in Igbo speech processing, and discuss the challenges and opportunities of building a robust TTS system. We conclude that IgboTTS represents both a cultural necessity and a technological opportunity that will contribute significantly to linguistic equity in global speech technology.
+                </p>
+            </section>
+
+            <!-- Keywords -->
+            <section>
+                <h3 class="text-xl font-semibold text-slate-800 mb-3">Keywords</h3>
+                <p class="text-slate-700">
+                    <span class="inline-block bg-primary/10 text-primary px-3 py-1 rounded-full text-sm mr-2 mb-2">Igbo language</span>
+                    <span class="inline-block bg-secondary/10 text-secondary px-3 py-1 rounded-full text-sm mr-2 mb-2">speech technology</span>
+                    <span class="inline-block bg-accent/10 text-accent px-3 py-1 rounded-full text-sm mr-2 mb-2">text-to-speech</span>
+                    <span class="inline-block bg-primary/10 text-primary px-3 py-1 rounded-full text-sm mr-2 mb-2">low-resource languages</span>
+                    <span class="inline-block bg-secondary/10 text-secondary px-3 py-1 rounded-full text-sm mr-2 mb-2">language preservation</span>
+                    <span class="inline-block bg-accent/10 text-accent px-3 py-1 rounded-full text-sm mr-2 mb-2">African NLP</span>
+                </p>
+            </section>
+
+            <!-- Introduction -->
+            <section>
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-secondary pb-2">1. Introduction</h2>
+                <p class="text-slate-700 leading-relaxed mb-4">
+                    Speech technology has advanced significantly in recent decades, with neural architectures enabling near-human performance in text-to-speech synthesis for high-resource languages such as English and Mandarin. These developments, however, have not extended equitably to African languages. For Igbo, one of Nigeria's major languages, speech technology is still in its infancy.
+                </p>
+                <p class="text-slate-700 leading-relaxed">
+                    A dedicated IgboTTS system would not only enhance accessibility for native speakers but also preserve oral traditions and facilitate modern applications in education, media, and healthcare. This paper provides a rationale for the creation of IgboTTS, situating it within the global push to reduce linguistic inequalities in artificial intelligence.
+                </p>
+            </section>
+
+            <!-- Motivations -->
+            <section>
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-accent pb-2">2. Motivations for IgboTTS</h2>
+                
+                <h3 class="text-xl font-semibold text-slate-800 mb-3">2.1 Linguistic and Cultural Preservation</h3>
+                <p class="text-slate-700 leading-relaxed mb-4">
+                    Igbo is an inherently tonal language, and much of its meaning is conveyed through pitch variations. Oral storytelling, proverbs, and songs form an essential part of Igbo heritage. Developing IgboTTS would digitally encode and preserve these tonal and prosodic features, creating tools for archiving oral traditions and fostering intergenerational transmission (Nwachukwu, 1983).
+                </p>
+
+                <h3 class="text-xl font-semibold text-slate-800 mb-3">2.2 Educational Applications</h3>
+                <p class="text-slate-700 leading-relaxed mb-4">
+                    IgboTTS would provide interactive learning tools for language acquisition, reading assistance, and pronunciation training. Such tools would support both formal education in Nigeria and informal learning in diaspora communities. Previous Igbo language technology work has shown the importance of digital tools in language learning, such as Igbo part-of-speech tagging and diacritic restoration (Onyenwe et al., 2014; Ezeani et al., 2016). IgboTTS would extend these efforts by providing learners with auditory feedback.
+                </p>
+
+                <h3 class="text-xl font-semibold text-slate-800 mb-3">2.3 Accessibility and Social Inclusion</h3>
+                <p class="text-slate-700 leading-relaxed mb-4">
+                    For visually impaired speakers, IgboTTS would make digital resources accessible by converting written Igbo texts into natural-sounding speech. Beyond accessibility, the technology would enable voice assistants, screen readers, and automated customer service systems in Igbo, supporting broader digital participation.
+                </p>
+
+                <h3 class="text-xl font-semibold text-slate-800 mb-3">2.4 Technological and Economic Opportunities</h3>
+                <p class="text-slate-700 leading-relaxed">
+                    IgboTTS could drive innovations in entertainment, media, and communication technology. Audiobooks, podcasts, radio broadcasting, and localized digital assistants could all be enhanced through synthetic Igbo speech. This has potential to create new industries, expand local markets, and provide employment opportunities in speech technology development.
+                </p>
+            </section>
+
+            <!-- Challenges -->
+            <section>
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-primary pb-2">3. Challenges and Considerations</h2>
+                
+                <h3 class="text-xl font-semibold text-slate-800 mb-3">3.1 Data Scarcity</h3>
+                <p class="text-slate-700 leading-relaxed mb-4">
+                    Developing IgboTTS requires large, high-quality speech corpora paired with transcriptions. Current Igbo speech datasets are limited, although initial efforts have been made in phonetic transcription and diacritic restoration (Ezeani et al., 2016). Significant community and institutional investment is needed to build scalable Igbo speech corpora.
+                </p>
+
+                <h3 class="text-xl font-semibold text-slate-800 mb-3">3.2 Tonal and Orthographic Complexity</h3>
+                <p class="text-slate-700 leading-relaxed mb-4">
+                    As a tonal language, Igbo presents unique challenges for speech synthesis. Accurate modeling of pitch, tone, and prosody is essential for intelligibility and naturalness. Diacritic information must be integrated into preprocessing pipelines to ensure correct pronunciation.
+                </p>
+
+                <h3 class="text-xl font-semibold text-slate-800 mb-3">3.3 Computational Resources and Expertise</h3>
+                <p class="text-slate-700 leading-relaxed">
+                    High-quality neural TTS systems require significant computational power and specialized expertise. For IgboTTS, collaborative efforts across universities, research labs, and projects such as Masakhane are essential to pool expertise and resources.
+                </p>
+            </section>
+
+            <!-- Conclusion -->
+            <section>
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-secondary pb-2">4. Conclusion</h2>
+                <p class="text-slate-700 leading-relaxed">
+                    The development of IgboTTS is both a cultural imperative and a technological opportunity. By creating a robust text-to-speech system for the Igbo language, researchers and developers can preserve cultural heritage, expand access to education, and foster digital inclusion. While challenges remain in data availability and tonal modeling, the benefits of IgboTTS for accessibility, education, and cultural preservation are significant. Investment in IgboTTS will ensure that the Igbo language thrives in the digital era and contributes to global speech technology diversity.
+                </p>
+            </section>
+
+            <!-- References -->
+            <section>
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-accent pb-2">References</h2>
+                <div class="space-y-3 text-slate-700">
+                    <p class="leading-relaxed">
+                        Nwachukwu, P. A. (1983). <em>Towards an Igbo literary standard: A study of the dialects of Igbo</em>. London: Kegan Paul International.
+                    </p>
+                    <p class="leading-relaxed">
+                        Onyenwe, I., Hepple, M., & Gaizauskas, R. (2014). Part-of-speech tagging for Igbo. <em>Proceedings of the 9th Language Resources and Evaluation Conference (LREC)</em>.
+                    </p>
+                    <p class="leading-relaxed">
+                        Ezeani, I., Onyenwe, I., Hepple, M., & Uchechukwu, C. (2016). Automatic diacritic restoration for Igbo language. <em>Proceedings of the 10th Language Resources and Evaluation Conference (LREC)</em>.
+                    </p>
+                    <p class="leading-relaxed">
+                        Orife, I., Kreutzer, J., Masakhane contributors, et al. (2020). Masakhane: Machine translation for Africa. <em>Proceedings of the 2020 EMNLP Workshop on AfricaNLP</em>.
+                    </p>
+                    <p class="leading-relaxed">
+                        Adebara, I., & Abdul-Mageed, M. (2022). Towards African natural language processing: Multilingual BERT for African languages. <em>Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (ACL)</em>.
+                    </p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center mt-12 text-slate-600">
+            <p>&copy; 2024 Nzubechukwu Dominic Nwoke. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        function downloadPDF() {
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF();
+            
+            // Set font
+            doc.setFont("helvetica");
+            
+            // Title
+            doc.setFontSize(16);
+            doc.setFont("helvetica", "bold");
+            doc.text("The Case for Developing IgboTTS:", 20, 20);
+            doc.text("Advancing Speech Technology for the Igbo Language", 20, 30);
+            
+            // Author info
+            doc.setFontSize(12);
+            doc.setFont("helvetica", "normal");
+            doc.text("Author: Nzubechukwu Dominic Nwoke", 20, 45);
+            doc.text("Institution: Chukwuemeka Odumegwu Ojukwu University", 20, 55);
+            doc.text("Date: October 2024", 20, 65);
+            
+            // Abstract
+            doc.setFontSize(14);
+            doc.setFont("helvetica", "bold");
+            doc.text("Abstract", 20, 85);
+            
+            doc.setFontSize(10);
+            doc.setFont("helvetica", "normal");
+            const abstractText = "Text-to-speech (TTS) technology has become a cornerstone of modern human-computer interaction, supporting accessibility, education, and communication across diverse languages. However, most advances in TTS remain focused on high-resource languages, while African languages such as Igbo remain largely excluded. The Igbo language, spoken by over 25 million people worldwide, requires urgent technological integration to safeguard its cultural vitality and support digital inclusion. This paper argues for the development of IgboTTS, a high-quality text-to-speech system tailored for the Igbo language.";
+            
+            const splitText = doc.splitTextToSize(abstractText, 170);
+            doc.text(splitText, 20, 95);
+            
+            // Keywords
+            doc.setFontSize(12);
+            doc.setFont("helvetica", "bold");
+            doc.text("Keywords", 20, 140);
+            
+            doc.setFontSize(10);
+            doc.setFont("helvetica", "normal");
+            doc.text("Igbo language, speech technology, text-to-speech, low-resource languages, language preservation, African NLP", 20, 150);
+            
+            // Add note about full paper
+            doc.setFontSize(10);
+            doc.setFont("helvetica", "italic");
+            doc.text("For the complete paper with all sections, please visit the online version.", 20, 170);
+            doc.text("This PDF contains a summary of the research paper.", 20, 180);
+            
+            // Save the PDF
+            doc.save('IgboTTS-Research-Paper.pdf');
+        }
+    </script>
+</body>
+</html>
